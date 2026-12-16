@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and cite the toolkit it supports."
+type: dataset
+title: "Island Data Protection Design Tool (IDPDT): assessment workbook and country evidence register"
+abstract: "An open workbook for scoring each part of a data protection law on Protection and on Fit to a small state's capacity, with the country evidence register for ten island jurisdictions."
+version: "1.0"
+date-released: "2026-12-14"
+license: CC-BY-4.0
+repository-code: "https://github.com/islanddigitalfutures/idpdt"
+url: "https://islanddigitalfutures.org/publications/data-protection-on-island-terms"
+authors:
+  - family-names: Shareef
+    given-names: Mohamed
+    orcid: "https://orcid.org/0009-0001-5480-6515"
+    affiliation: "Island Digital Futures Institute"
+keywords:
+  - data protection
+  - small island developing states
+  - digital public infrastructure
+  - legislative design
+references:
+  - type: report
+    title: "Data protection on island terms: A practical toolkit for designing, assessing and implementing data protection laws in small island and resource-constrained states (Toolkit 1.0)"
+    authors:
+      - family-names: Shareef
+        given-names: Mohamed
+        orcid: "https://orcid.org/0009-0001-5480-6515"
+    institution:
+      name: "Island Digital Futures Institute"
+    year: 2026
+    doi: "10.13140/RG.2.2.13632.37128"
+    url: "https://islanddigitalfutures.org/publications/data-protection-on-island-terms"
